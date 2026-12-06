@@ -67,3 +67,7 @@ This is host firewall visibility and investigation, not a production next-genera
 CyberSentinel builds upon [Signalith](https://github.com/jrsamsanchez/Signalith), an open-source SIEM. Preserve the accompanying upstream LICENSE, NOTICE, copyright statements and third-party attribution. NetShield and the associated SOC integration changes are presented as project contributions; inherited product functionality is not claimed as original work.
 
 Source revision: `97e7ac98` (integrated repository). Portfolio export contains selected files only.
+
+## Project screenshots
+
+[View dashboard screenshots](screenshots/README.md)
