@@ -1,0 +1,122 @@
+{
+  "integrated_revision": "97e7ac98916e60b8b880a7c0c2b9ee2a3d17de72",
+  "baseline": "249c9286faca8bc63870f3f5a9f4f3b318ff503b",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "68206dc92ca87e12cd9c5e14c249ceef8faa046a653482309f5d1db34beac180"
+    },
+    {
+      "path": "cybersentinel/modules/live_monitor/collect.ps1",
+      "sha256": "d0c5de7f6faed7cee5983a575b0c644b8f95c2d18f6fe2c92d89cdc514427dca"
+    },
+    {
+      "path": "cybersentinel/modules/live_monitor/monitor.py",
+      "sha256": "818210dce42efdce60575a9785dc781bcc7b3789dcb3d4ae427463ae124147fa"
+    },
+    {
+      "path": "cybersentinel/modules/live_monitor/soc_operations.py",
+      "sha256": "a9b4f1ca00a66845da4d264860ad20daf6b50a0990d4d990695aede5679c6962"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/Run-NetShield-Application-Lab.ps1",
+      "sha256": "ad0392eccd18df7759ed6eedf327899e3ccf61a0f109f548ff614306bbd5e65f"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/Run-NetShield-Policy-Lab.ps1",
+      "sha256": "7fd3f21a371c3f533ef32ff0599c63a2a85621650babcf83ad995b7dcf0bc9f3"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/Start-NetShield-Live.ps1",
+      "sha256": "9ed44a62686d0f77edf59066be3f8630f4c9eb5192a50c404be1a440e9119560"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/app.css",
+      "sha256": "f2eee230b548c7da23479a60216f787e0f5499985c4c975a02f5a41ad4295e5b"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/app.js",
+      "sha256": "20024535318f74e98d5d54e49052b2285aee831d4aef70a4c8e4618971bbc318"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/index.html",
+      "sha256": "715cf0f08bf6c4ef7500e02e013a53104b8a2c385c63a4f8d026241ea511f7ec"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/inventory.ps1",
+      "sha256": "ef27bb594553f6b4dbe57f03f653b5d36c538f899c768d9a7159876def3d0647"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/network-command.ps1",
+      "sha256": "5f29bc32b7db258831c41af5e093aa26fe9f41047da297cb9c1b17fb694b1a12"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/operations-audit.ps1",
+      "sha256": "42cac7bd1cac1769d5d7ded3636860c738ea7c45233a4f7f8b6f312e7fc4ccad"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/server.py",
+      "sha256": "3c884ab1e907325f1aac7735dfa9734869236d68269bbbba7f5e85b357aad5ff"
+    },
+    {
+      "path": "cybersentinel/modules/netshield/snapshot.ps1",
+      "sha256": "116a5c7f133aeb5bfac9252049da1e8f6631ab0c538f24bd85fbba17fb96dc43"
+    },
+    {
+      "path": "cybersentinel/tests/fixtures/network_analysis/README.md",
+      "sha256": "96e6f89c4ad2aefe128170c66dffc5b0b2dbe9ce262b1ae466471f346fb36cc4"
+    },
+    {
+      "path": "cybersentinel/tests/fixtures/network_analysis/network-analysis-report.json",
+      "sha256": "03b8eadcf6bb24bd1261b3e106e47c3a3c39dc09c29b1b5037a1a84182405e6b"
+    },
+    {
+      "path": "cybersentinel/tests/fixtures/network_analysis/network-baseline.csv",
+      "sha256": "516f2da01fcaa2eef88a97b9ed84d2a4e34d57f1e80f0a91a2c10bf211ef61aa"
+    },
+    {
+      "path": "cybersentinel/tests/test_advanced_detection.py",
+      "sha256": "378bb22119061fbd8dd94933c3331578e043319077de470d8fcb13edaf6be45c"
+    },
+    {
+      "path": "cybersentinel/tests/test_behavioral_detection.py",
+      "sha256": "df6e23784c9d857cc03ef35583f90be41ad8fda983200d6a41e264d83f064006"
+    },
+    {
+      "path": "cybersentinel/tests/test_contextual_detection.py",
+      "sha256": "ce77f6cd929e57dae381a4d749e1b609c6018527d4198bf60f2030ee1cc4dd89"
+    },
+    {
+      "path": "cybersentinel/tests/test_netshield.py",
+      "sha256": "c9622ea1c96fc8503f167ca7f81dd1af1c6294b7158846f46c21c5928db6fa5f"
+    },
+    {
+      "path": "cybersentinel/tests/test_netshield_inventory.py",
+      "sha256": "49a618595eed528b3b6cf8573ab0f64c1193416afac0a34599cc881388fa3312"
+    },
+    {
+      "path": "cybersentinel/tests/test_netshield_live.py",
+      "sha256": "603ea2ff4d0f29fa1875167b487fce176f41f73b245f77f7bda08b195af157dd"
+    },
+    {
+      "path": "cybersentinel/tests/test_netshield_observatory.cjs",
+      "sha256": "ec8949dacf345f0ee0a097089327dd64a55fe216495496f1432248eb00c231bf"
+    },
+    {
+      "path": "cybersentinel/tests/test_netshield_policy_lab.py",
+      "sha256": "50955341f6b14258362cec7130d314934c7edf97fcfd801478784b24f4548aac"
+    },
+    {
+      "path": "cybersentinel/tests/test_network_analysis.py",
+      "sha256": "659aed25f5f44a06c0005fca81a67431bc61f59707fb880e07589024bd2f9e5c"
+    },
+    {
+      "path": "cybersentinel/tests/test_soc_operations.py",
+      "sha256": "9907fdaf5ffb686533716d863c434bd89397e33c382f424065fffefc302ff5c6"
+    }
+  ]
+}
